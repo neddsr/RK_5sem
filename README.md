@@ -287,6 +287,6 @@ Python 3.10+, затем:
 pip install -r service/requirements.txt
 
 python src/render\_animation.py            # наш код: 180 кадров в output/frames/
-python src/make\_gif.py                    # наш код: output/bmw\_animation.gif
+python src/make\_gif.py                    # наш код: output/bmw_animation.gif
 ```
 
